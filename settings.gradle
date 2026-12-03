@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RNA Launcher"
+rootProject.name = 'RNA Launcher'
 include ':app'
